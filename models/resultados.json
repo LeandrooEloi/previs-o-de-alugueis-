@@ -1,0 +1,325 @@
+{
+  "gerado_em": "2026-12-10T15:16:38",
+  "n_total": 10199,
+  "n_treino": 8159,
+  "n_teste": 2040,
+  "criterio_escolha": "regra de 1 erro-padrão: RMSE de validação de R$ 2.011, empatado com o menor (GradientBoostingRegressor, R$ 2.006 ± 32), com previsões coerentes (monotônicas)",
+  "menor_rmse_cv": "GradientBoostingRegressor",
+  "melhor_modelo": "HistGradientBoosting (monotônico)",
+  "faixa_simulador": {
+    "inferior": 0.6228047525672195,
+    "superior": 1.6352642391565666,
+    "cobertura_nominal": 0.8,
+    "cobertura_teste": {
+      "geral": 0.7887254901960784,
+      "ate_2000": 0.8139841688654353,
+      "2000_5000": 0.8190954773869347,
+      "5000_8000": 0.7871485943775101,
+      "acima_8000": 0.6075949367088608
+    }
+  },
+  "modelos": [
+    {
+      "modelo": "GradientBoostingRegressor",
+      "log_no_alvo": true,
+      "melhores_parametros": {
+        "learning_rate": 0.05,
+        "max_depth": 5,
+        "n_estimators": 200
+      },
+      "cv_rmse": 2005.8338376936274,
+      "cv_erro_padrao": 31.59506947128699,
+      "teste": {
+        "mae": 1240.2915577936694,
+        "rmse": 2029.2798277680192,
+        "r2": 0.6243821489525934,
+        "mape": 0.3192130623902299
+      },
+      "ic95_rmse_teste": [
+        1899.8528608929885,
+        2156.3544086598154
+      ],
+      "tempo_s": 59.7
+    },
+    {
+      "modelo": "HistGradientBoosting (monotônico)",
+      "log_no_alvo": true,
+      "melhores_parametros": {
+        "learning_rate": 0.05,
+        "max_iter": 300,
+        "max_leaf_nodes": 15
+      },
+      "cv_rmse": 2010.8437094694589,
+      "cv_erro_padrao": 27.373031200477335,
+      "teste": {
+        "mae": 1248.7610181109312,
+        "rmse": 2030.4000617720744,
+        "r2": 0.6239673258945011,
+        "mape": 0.3242550146759847
+      },
+      "ic95_rmse_teste": [
+        1904.7523492483788,
+        2162.725207909837
+      ],
+      "tempo_s": 36.9
+    },
+    {
+      "modelo": "RandomForestRegressor",
+      "log_no_alvo": true,
+      "melhores_parametros": {
+        "max_depth": 10,
+        "n_estimators": 300
+      },
+      "cv_rmse": 2026.5452740218673,
+      "cv_erro_padrao": 32.773494623197514,
+      "teste": {
+        "mae": 1236.9674872776964,
+        "rmse": 2032.102525198335,
+        "r2": 0.6233364647368482,
+        "mape": 0.319308296937864
+      },
+      "ic95_rmse_teste": [
+        1904.3787657552036,
+        2158.9770457284308
+      ],
+      "tempo_s": 78.2
+    },
+    {
+      "modelo": "MLPRegressor",
+      "log_no_alvo": true,
+      "melhores_parametros": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          64
+        ]
+      },
+      "cv_rmse": 2056.2376468112157,
+      "cv_erro_padrao": 26.308849877933127,
+      "teste": {
+        "mae": 1284.8711821209918,
+        "rmse": 2111.2876532411233,
+        "r2": 0.5934095598910759,
+        "mape": 0.3296140064726333
+      },
+      "ic95_rmse_teste": [
+        1982.5199520434826,
+        2237.7542901925985
+      ],
+      "tempo_s": 43.8
+    },
+    {
+      "modelo": "LinearRegression (sem log)",
+      "log_no_alvo": false,
+      "melhores_parametros": {},
+      "cv_rmse": 2147.2573306847385,
+      "cv_erro_padrao": 21.967369411886995,
+      "teste": {
+        "mae": 1478.5870564722456,
+        "rmse": 2139.9520783561015,
+        "r2": 0.5822942601327543,
+        "mape": 0.4834754204063859
+      },
+      "ic95_rmse_teste": [
+        2034.9136806635286,
+        2254.6203681463953
+      ],
+      "tempo_s": 8.7
+    },
+    {
+      "modelo": "DecisionTreeRegressor",
+      "log_no_alvo": true,
+      "melhores_parametros": {
+        "max_depth": 15,
+        "min_samples_leaf": 20
+      },
+      "cv_rmse": 2114.421874966967,
+      "cv_erro_padrao": 31.86553134923652,
+      "teste": {
+        "mae": 1345.6223693270697,
+        "rmse": 2167.827348430034,
+        "r2": 0.5713412147069221,
+        "mape": 0.34922432586899455
+      },
+      "ic95_rmse_teste": [
+        2040.765462715644,
+        2295.787555914811
+      ],
+      "tempo_s": 1.5
+    },
+    {
+      "modelo": "KNeighborsRegressor",
+      "log_no_alvo": true,
+      "melhores_parametros": {
+        "n_neighbors": 10,
+        "weights": "distance"
+      },
+      "cv_rmse": 2144.8073374104465,
+      "cv_erro_padrao": 19.717890117427935,
+      "teste": {
+        "mae": 1338.0151304415176,
+        "rmse": 2171.624639787361,
+        "r2": 0.5698381725708022,
+        "mape": 0.34123744847773113
+      },
+      "ic95_rmse_teste": [
+        2043.7787037218432,
+        2301.8907760386123
+      ],
+      "tempo_s": 4.5
+    },
+    {
+      "modelo": "Lasso",
+      "log_no_alvo": true,
+      "melhores_parametros": {
+        "alpha": 0.01
+      },
+      "cv_rmse": 2244.9104674551913,
+      "cv_erro_padrao": 28.310937582820564,
+      "teste": {
+        "mae": 1377.3338652239331,
+        "rmse": 2241.3722012137496,
+        "r2": 0.5417628346768617,
+        "mape": 0.36692687636662064
+      },
+      "ic95_rmse_teste": [
+        2101.025356080408,
+        2381.557767440086
+      ],
+      "tempo_s": 0.5
+    },
+    {
+      "modelo": "ElasticNet",
+      "log_no_alvo": true,
+      "melhores_parametros": {
+        "alpha": 0.01,
+        "l1_ratio": 0.8
+      },
+      "cv_rmse": 2246.1554194700584,
+      "cv_erro_padrao": 28.41493795700673,
+      "teste": {
+        "mae": 1375.8248963885314,
+        "rmse": 2242.6063347616373,
+        "r2": 0.5412580710754679,
+        "mape": 0.36592999196990633
+      },
+      "ic95_rmse_teste": [
+        2101.0929912319534,
+        2383.053660655591
+      ],
+      "tempo_s": 2.1
+    },
+    {
+      "modelo": "Ridge",
+      "log_no_alvo": true,
+      "melhores_parametros": {
+        "alpha": 100
+      },
+      "cv_rmse": 2252.0283288807104,
+      "cv_erro_padrao": 29.223324388130447,
+      "teste": {
+        "mae": 1372.2242492497676,
+        "rmse": 2248.0334136098036,
+        "r2": 0.5390350852438348,
+        "mape": 0.3634385139457373
+      },
+      "ic95_rmse_teste": [
+        2105.050955104652,
+        2393.1376871870893
+      ],
+      "tempo_s": 0.4
+    },
+    {
+      "modelo": "LinearRegression",
+      "log_no_alvo": true,
+      "melhores_parametros": {},
+      "cv_rmse": 2255.777956681957,
+      "cv_erro_padrao": 29.507241537476055,
+      "teste": {
+        "mae": 1373.2575636765628,
+        "rmse": 2251.509182797939,
+        "r2": 0.5376085528314349,
+        "mape": 0.3633275721366181
+      },
+      "ic95_rmse_teste": [
+        2109.9907615862676,
+        2395.9819347822413
+      ],
+      "tempo_s": 4.7
+    },
+    {
+      "modelo": "SGDRegressor",
+      "log_no_alvo": true,
+      "melhores_parametros": {
+        "alpha": 0.0001,
+        "eta0": 0.001,
+        "learning_rate": "adaptive"
+      },
+      "cv_rmse": 2255.8014691825806,
+      "cv_erro_padrao": 29.52478983206171,
+      "teste": {
+        "mae": 1373.3061805130635,
+        "rmse": 2251.9151854655242,
+        "r2": 0.5374417766185513,
+        "mape": 0.3631960185998345
+      },
+      "ic95_rmse_teste": [
+        2110.288956672976,
+        2396.7630805894682
+      ],
+      "tempo_s": 2.0
+    }
+  ],
+  "interpretacao": {
+    "coef_lasso": {
+      "area": 0.36459,
+      "furniture": 0.29798,
+      "city_São Paulo": 0.26636,
+      "bathroom": 0.13858,
+      "city_Rio de Janeiro": 0.12507,
+      "city_Campinas": -0.08585,
+      "floor": 0.0763,
+      "property_tax": 0.07329,
+      "parking_spaces": 0.05762,
+      "hoa": 0.00568,
+      "rooms": 0.0,
+      "city_Belo Horizonte": -0.0,
+      "city_Porto Alegre": -0.0,
+      "animal": -0.0
+    },
+    "coef_ridge": {
+      "area": 0.35784,
+      "furniture": 0.32004,
+      "city_São Paulo": 0.23156,
+      "city_Campinas": -0.21924,
+      "city_Rio de Janeiro": 0.14265,
+      "bathroom": 0.13759,
+      "city_Porto Alegre": -0.10607,
+      "floor": 0.07695,
+      "property_tax": 0.07423,
+      "parking_spaces": 0.07171,
+      "city_Belo Horizonte": -0.0489,
+      "animal": -0.02675,
+      "hoa": 0.012,
+      "rooms": 0.00517
+    },
+    "importancia_arvore": {
+      "modelo": "GradientBoostingRegressor",
+      "valores": {
+        "area": 0.57869,
+        "property_tax": 0.13198,
+        "hoa": 0.09305,
+        "bathroom": 0.06509,
+        "furniture": 0.0378,
+        "city_São Paulo": 0.03197,
+        "floor": 0.01961,
+        "parking_spaces": 0.01246,
+        "rooms": 0.01011,
+        "city_Campinas": 0.00763,
+        "city_Rio de Janeiro": 0.00486,
+        "city_Belo Horizonte": 0.00336,
+        "animal": 0.00191,
+        "city_Porto Alegre": 0.00148
+      }
+    }
+  }
+}

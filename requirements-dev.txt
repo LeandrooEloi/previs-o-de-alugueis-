@@ -1,0 +1,5 @@
+# Dependências extras para abrir e executar o notebook.
+-r requirements.txt
+jupyter
+nbconvert>=7.16
+ipykernel>=7.1

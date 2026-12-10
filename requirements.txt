@@ -1,0 +1,12 @@
+# Versões fixas: o modelo salvo (models/melhor_modelo.joblib) foi treinado com
+# scikit-learn 1.7.2 e precisa da mesma versão para ser carregado.
+pandas==2.3.3
+numpy==2.5.0
+scikit-learn==1.7.2
+statsmodels==0.15.0
+scipy==1.16.3
+plotly==6.6.0
+matplotlib==3.10.7
+seaborn==0.13.2
+streamlit==1.52.1
+joblib==1.5.2
