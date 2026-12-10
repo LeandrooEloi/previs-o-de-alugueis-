@@ -6,6 +6,14 @@ O projeto prevê o valor do aluguel de imóveis em cinco cidades brasileiras (S�
 
 **Pergunta central:** quanto deve custar o aluguel de um imóvel, dados a cidade, a área, os quartos, as vagas e as outras características?
 
+## Acesse o aplicativo
+
+**https://previsao-de-aluguel.onrender.com**
+
+<img src="docs/qrcode.png" alt="QR code para o aplicativo" width="180">
+
+Aponte a câmera do celular para o QR code para abrir o app. Ele está hospedado no plano gratuito do Render, então o primeiro acesso pode levar até um minuto enquanto o servidor acorda.
+
 ## Resultados principais
 
 | Modelo | RMSE no teste | MAE | R² | MAPE |
@@ -52,6 +60,7 @@ O projeto prevê o valor do aluguel de imóveis em cinco cidades brasileiras (S�
 ├── requirements.txt      # dependências do app e do treino (versões fixas)
 ├── requirements-dev.txt  # + Jupyter, para o notebook
 ├── render.yaml         # configuração de deploy no Render
+├── docs/qrcode.png     # QR code com o link do app
 └── PROJETO.md          # especificação do trabalho
 ```
 
@@ -121,7 +130,7 @@ python -m nbconvert --to notebook --execute --inplace notebooks/analise.ipynb
 
 ## Deploy no Render
 
-O repositório já traz os dados limpos e o modelo treinado (`data/` e `models/`), então o app sobe sem precisar treinar. O arquivo `render.yaml` configura tudo:
+O app está publicado em https://previsao-de-aluguel.onrender.com. O repositório já traz os dados limpos e o modelo treinado (`data/` e `models/`), então o app sobe sem precisar treinar. O arquivo `render.yaml` configura tudo:
 
 1. No Render, escolha **New > Blueprint** e aponte para este repositório (ou **New > Web Service** e preencha os campos abaixo).
 2. **Build command:** `pip install -r requirements.txt`
